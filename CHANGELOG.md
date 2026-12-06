@@ -1,0 +1,21 @@
+# Changelog
+
+## v1.3 (103) - 2026-04-06
+- Bumped version to v1.3
+- Added WebUI thermal prop status (`getprop | grep thermal`)
+- Added `action.sh` (Action button) to start/stop local WebUI server
+
+## v1.2 (102) - 2026-04-06
+- Rebranded module to **DISABLE THERMAL UNIVARSAL**
+- Author: **CJ7**
+- Added WebUI (`webroot/`) with thermal status view and manual disable action
+- Added banner to WebUI
+- Cleaned up installer/service scripts and metadata
+- Added Magisk update channel (`update.json`)
+
+## v1.1
+- Minor update
+- Stabilization system
+
+## v1.0
+- Initial universal build
