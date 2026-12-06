@@ -4,7 +4,7 @@
 
 **Magisk / KernelSU Module untuk menonaktifkan thermal secara universal (best-effort)**
 
-![Version](https://img.shields.io/badge/Version-1.11-7c3aed?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.12-7c3aed?style=flat-square)
 ![Updated](https://img.shields.io/badge/Updated-2026--04--06-blue?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Android-green?style=flat-square)
 ![Author](https://img.shields.io/badge/Author-CJ7-orange?style=flat-square)

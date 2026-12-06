@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.12 (112) - 2026-04-06
+- Bumped version to v1.12
+- WebUI redesigned: more aggressive "gacor" gaming neon dashboard style
+
 ## v1.11 (111) - 2026-04-06
 - Bumped version to v1.11
 - Replaced YouTube-style WebUI with a clean gaming/thermal control dashboard
