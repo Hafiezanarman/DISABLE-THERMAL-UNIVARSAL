@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.13 (113) - 2026-04-06
+- Bumped version to v1.13
+- WebUI redesigned to a more realistic, clean control-panel dashboard style
+
 ## v1.12 (112) - 2026-04-06
 - Bumped version to v1.12
 - WebUI redesigned: more aggressive "gacor" gaming neon dashboard style
