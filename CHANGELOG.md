@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.10 (110) - 2026-04-06
+- Bumped version to v1.10
+- Added Gaming Dashboard to WebUI (max temp, thermal status, mode, connection)
+
 ## v1.9 (109) - 2026-04-06
 - Bumped version to v1.9
 - WebUI redesigned: YouTube-inspired interface
