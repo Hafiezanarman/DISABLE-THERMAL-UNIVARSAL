@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4 (104) - 2026-04-06
+- Bumped version to v1.4
+- WebUI redesign: dark purple theme (UI refresh)
+- Improved status display polish
+- Updated WebUI banner
+
 ## v1.3 (103) - 2026-04-06
 - Bumped version to v1.3
 - Added WebUI thermal prop status (`getprop | grep thermal`)
