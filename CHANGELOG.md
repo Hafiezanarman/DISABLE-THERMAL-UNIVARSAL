@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9 (109) - 2026-04-06
+- Bumped version to v1.9
+- WebUI redesigned: YouTube-inspired interface
+
 ## v1.8 (108) - 2026-04-06
 - Bumped version to v1.8
 - WebUI redesigned: more realistic, cleaner dashboard interface
