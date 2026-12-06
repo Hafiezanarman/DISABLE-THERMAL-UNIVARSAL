@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.5 (105) - 2026-04-06
+- Bumped version to v1.5
+- Added YouTube icon/link in WebUI (CJ7xGAM1NG)
+- Synced update metadata
+
 ## v1.4 (104) - 2026-04-06
 - Bumped version to v1.4
 - WebUI redesign: dark purple theme (UI refresh)
