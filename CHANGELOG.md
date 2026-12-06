@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.15 (115) - 2026-04-06
+- Bumped version to v1.15
+- Switched WebUI and module messages to English
+- WebUI banner display fixed to show full image (no crop/zoom)
+
+## v1.14 (114) - 2026-04-06
+- Bumped version to v1.14
+- WebUI banner display fixed to show full image (no crop/zoom)
+
 ## v1.13 (113) - 2026-04-06
 - Bumped version to v1.13
 - WebUI redesigned to a more realistic, clean control-panel dashboard style
