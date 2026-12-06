@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.11 (111) - 2026-04-06
+- Bumped version to v1.11
+- Replaced YouTube-style WebUI with a clean gaming/thermal control dashboard
+
 ## v1.10 (110) - 2026-04-06
 - Bumped version to v1.10
 - Added Gaming Dashboard to WebUI (max temp, thermal status, mode, connection)
