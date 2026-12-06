@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6 (106) - 2026-04-06
+- Bumped version to v1.6
+- Updated WebUI banner
+- Refined WebUI layout (lebih rapi)
+
 ## v1.5 (105) - 2026-04-06
 - Bumped version to v1.5
 - Added YouTube icon/link in WebUI (CJ7xGAM1NG)
